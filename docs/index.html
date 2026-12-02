@@ -19,7 +19,7 @@
   
 <script type="module">
 import init, * as bindings from '/russet-32b40a9a54c2eb6.js';
-const wasm = await init({ module_or_path: '/russet-fef5512911e2b353_bg.wasm' });
+const wasm = await init({ module_or_path: '/russet-4487ab5d092a166f_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -36,7 +36,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #loading_text { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
                     color: #cccccc; font-family: sans-serif; }
   </style>
-<link rel="modulepreload" href="/russet-32b40a9a54c2eb6.js" crossorigin="anonymous" integrity="sha384-6JRzMYVmYRI8brJV9YCBRMWyjDry39Bh9wtKitq5PQc4vKxmpf5Fj4N3PdzITQQg"><link rel="preload" href="/russet-fef5512911e2b353_bg.wasm" crossorigin="anonymous" integrity="sha384-/OSTRpMf1IrVKjNdHmoTPeA0ExSxtvszUZyos8a10W7I8p4yfNFFDovj8X4OYTUm" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/russet-32b40a9a54c2eb6.js" crossorigin="anonymous" integrity="sha384-6JRzMYVmYRI8brJV9YCBRMWyjDry39Bh9wtKitq5PQc4vKxmpf5Fj4N3PdzITQQg"><link rel="preload" href="/russet-4487ab5d092a166f_bg.wasm" crossorigin="anonymous" integrity="sha384-DzLsoHgi3RuC2EOYJVuDoXhud8IUiTvyZe2FGLCIOY+ivIs3IYSjYr/2xEFC9brg" as="fetch" type="application/wasm"></head>
 <body>
   <!-- The id is hardcoded in src/main.rs (wasm entry point): keep both in sync. -->
   <canvas id="russet_canvas"></canvas>
