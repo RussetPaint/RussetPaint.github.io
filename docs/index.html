@@ -18,8 +18,8 @@
        Rust's bulk-memory output by default. -->
   
 <script type="module">
-import init, * as bindings from '/russet-b6e37380c3e64451.js';
-const wasm = await init({ module_or_path: '/russet-d858c8d9bdf195f0_bg.wasm' });
+import init, * as bindings from '/russet-a7c40b78a08fcb2a.js';
+const wasm = await init({ module_or_path: '/russet-af59651772d70c29_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -36,7 +36,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #loading_text { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
                     color: #cccccc; font-family: sans-serif; }
   </style>
-<link rel="modulepreload" href="/russet-b6e37380c3e64451.js" crossorigin="anonymous" integrity="sha384-WgXe/Kyg+rG+zlAloZZXrBkiHvKu7jBT0Fuu+SdWxYoBTQzHma4C6Oyk0raTXEZd"><link rel="preload" href="/russet-d858c8d9bdf195f0_bg.wasm" crossorigin="anonymous" integrity="sha384-N2Ac3aOndOSVfyeNgt9u9CTXZ6NACziF4IYc77YO6cjugBqHdDiruhwcG4isoBTn" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/russet-a7c40b78a08fcb2a.js" crossorigin="anonymous" integrity="sha384-anaNkzAlReH8VZ8lEweg+Zm5qeoB+8kkXUGQePxI0K7eHTAzzpAHaJvKG7iRpG97"><link rel="preload" href="/russet-af59651772d70c29_bg.wasm" crossorigin="anonymous" integrity="sha384-106M6PJaKlROX5xoicYbbD/KZ/KROx9KJJkIfTlEra4A81ubSJ/uCFN6//E2iLY9" as="fetch" type="application/wasm"></head>
 <body>
   <!-- The id is hardcoded in src/main.rs (wasm entry point): keep both in sync. -->
   <canvas id="russet_canvas"></canvas>
