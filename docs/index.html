@@ -18,8 +18,8 @@
        Rust's bulk-memory output by default. -->
   
 <script type="module">
-import init, * as bindings from '/russet-a7c40b78a08fcb2a.js';
-const wasm = await init({ module_or_path: '/russet-af59651772d70c29_bg.wasm' });
+import init, * as bindings from '/russet-4e5d418294587380.js';
+const wasm = await init({ module_or_path: '/russet-6b902580c9cc9e3b_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -29,6 +29,20 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
 
+  <!-- Favicon (owner request 2026-12-10): the frozen vector source itself —
+       the same SVG `build.rs` rasterizes for the exe/window icons. No
+       generated binary rides the web page: browsers rasterize SVG favicons
+       themselves (Chrome/Edge/Firefox; Safari ignores tab favicons unless
+       pinned). Trunk's icon pipeline copies the file into dist (content-
+       hashed, e.g. `icon-<16-hex>.svg`, byte-identical) and rewrites this
+       tag to `<link rel="icon" href="/icon-<hash>.svg">` plus a sha384
+       integrity digest. The href resolves
+       relative to THIS file, so `../` reaches the repo root like the
+       manifest link above. Trunk has no profile-conditional HTML: the link
+       is emitted by `trunk serve` too — harmless, and the release build is
+       what ships the favicon to users. -->
+  <link rel="icon" href="/icon-58b2cb04204392a1.svg" integrity="sha384-UZS0BD5xUgUB5w9EVKc0EAACIWxdsZAudsDc83qCEnCSnUJIU1QC8mub3OvMiep6"/>
+
   <style>
     html, body { margin: 0; padding: 0; width: 100%; height: 100%;
                  overflow: hidden; background: #1e1e1e; }
@@ -36,7 +50,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #loading_text { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
                     color: #cccccc; font-family: sans-serif; }
   </style>
-<link rel="modulepreload" href="/russet-a7c40b78a08fcb2a.js" crossorigin="anonymous" integrity="sha384-anaNkzAlReH8VZ8lEweg+Zm5qeoB+8kkXUGQePxI0K7eHTAzzpAHaJvKG7iRpG97"><link rel="preload" href="/russet-af59651772d70c29_bg.wasm" crossorigin="anonymous" integrity="sha384-106M6PJaKlROX5xoicYbbD/KZ/KROx9KJJkIfTlEra4A81ubSJ/uCFN6//E2iLY9" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/russet-4e5d418294587380.js" crossorigin="anonymous" integrity="sha384-vVxHoNGKSPPTEt8Q0O6PKUxcWDeSXLhzGtRAyVrQ9oQBFVgLhRxH4yBlKzqAnsd0"><link rel="preload" href="/russet-6b902580c9cc9e3b_bg.wasm" crossorigin="anonymous" integrity="sha384-v5ZepOE2xPCWmuQCS7Na7eWh/MdJQcRZzVTJCW6Js6dIZIFg/sxlmFKP0Q+HUy8I" as="fetch" type="application/wasm"></head>
 <body>
   <!-- The id is hardcoded in src/main.rs (wasm entry point): keep both in sync. -->
   <canvas id="russet_canvas"></canvas>
